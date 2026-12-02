@@ -7260,6 +7260,94 @@
      18
     ]
    ]
+  },
+  {
+   "id": "vangelis-goodbye-01122026",
+   "week": null,
+   "name": "Vangelis Goodbye",
+   "date": "2026-12-01",
+   "teams": {
+    "A": [
+     "Juan",
+     "Germana",
+     "Vangelis",
+     "Albert",
+     "Ataturk",
+     "Fran"
+    ],
+    "B": [
+     "Carrie",
+     "Andrew",
+     "Claudia",
+     "Alex",
+     "Mish",
+     "Mitesh"
+    ],
+    "C": [
+     "Dan T",
+     "Andre",
+     "Dariusz",
+     "Michalis",
+     "Karolina",
+     "Monika"
+    ]
+   },
+   "matches": [
+    [
+     "A",
+     "B",
+     16,
+     20
+    ],
+    [
+     "B",
+     "C",
+     17,
+     27
+    ],
+    [
+     "A",
+     "C",
+     19,
+     22
+    ],
+    [
+     "A",
+     "B",
+     24,
+     11
+    ],
+    [
+     "B",
+     "C",
+     17,
+     27
+    ],
+    [
+     "A",
+     "C",
+     18,
+     19
+    ],
+    [
+     "A",
+     "B",
+     21,
+     20
+    ],
+    [
+     "B",
+     "C",
+     18,
+     24
+    ],
+    [
+     "A",
+     "C",
+     20,
+     30
+    ]
+   ]
   }
  ],
  "legacy": [
