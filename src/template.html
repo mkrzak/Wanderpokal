@@ -928,6 +928,7 @@ function renderPhotos(){
   allNights().filter(n => !isSpecial(n) && n.week).forEach(n => weeks.set(n.week, {kind: 'weekly', week: n.week, date: n.date, photos: []}));
   const wkItems = [...weeks.values()].map(c => { const hit = withIdx.find(([p]) => p.kind === 'weekly' && p.week === c.week); return hit || [c, -1]; });
   withIdx.filter(([p]) => p.kind === 'weekly' && !p.week).forEach(x => wkItems.push(x));        // undated photo(s)
+  withIdx.filter(([p]) => p.kind === 'weekly' && p.week && !weeks.has(p.week)).forEach(x => wkItems.push(x));   // photo for a week whose scores aren't in yet
   const sortKey = ([c]) => c.date || '2024-12-31';               // week 8 has no date: keep it between weeks 7 and 9
   wkItems.sort((a, b) => sortKey(b).localeCompare(sortKey(a)) || (b[0].week || 0) - (a[0].week || 0));
   // every past special, with its photo card if there is one

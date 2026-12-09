@@ -1,6 +1,18 @@
 {
  "cards": [
   {
+   "kind": "weekly",
+   "date": "2026-12-08",
+   "week": 93,
+   "photos": [
+    {
+     "f": "2026-12-08_week93.jpg",
+     "w": 1600,
+     "h": 1200
+    }
+   ]
+  },
+  {
    "kind": "special",
    "date": "2026-12-01",
    "name": "Vangelis Goodbye",
