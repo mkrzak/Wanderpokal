@@ -2,6 +2,105 @@
  "_note": "5-team tournament specials (P, A, R, T, Y). Group games g0-g9 follow the Live tournaments timetable; k0 = semi-final 1 (1st v 4th), k1 = semi-final 2 (2nd v 3rd), k2 = grand final, k3 = wooden spoon (5th v lower-scoring semi loser). a = first team's score. Other formats: 'letters' lists the team letters, 'labels' names game stages by key prefix, 'places' gives the final order.",
  "tournaments": [
   {
+   "name": "Christmas Tournament",
+   "date": "2026-12-12",
+   "letters": "ANGEL",
+   "_source": "Score sheet photo 12 Dec 2026. Rosters not recorded yet. Sheet's L 'For' total says 105; the games add to 113.",
+   "teams": {
+    "A": [],
+    "N": [],
+    "G": [],
+    "E": [],
+    "L": []
+   },
+   "games": {
+    "g0": [
+     "A",
+     "N",
+     16,
+     28
+    ],
+    "g1": [
+     "G",
+     "E",
+     23,
+     12
+    ],
+    "g2": [
+     "N",
+     "G",
+     30,
+     22
+    ],
+    "g3": [
+     "A",
+     "L",
+     21,
+     32
+    ],
+    "g4": [
+     "A",
+     "E",
+     24,
+     25
+    ],
+    "g5": [
+     "N",
+     "L",
+     29,
+     26
+    ],
+    "g6": [
+     "E",
+     "L",
+     26,
+     24
+    ],
+    "g7": [
+     "A",
+     "G",
+     23,
+     22
+    ],
+    "g8": [
+     "G",
+     "L",
+     21,
+     31
+    ],
+    "g9": [
+     "N",
+     "E",
+     25,
+     27
+    ],
+    "k0": [
+     "N",
+     "G",
+     31,
+     17
+    ],
+    "k1": [
+     "L",
+     "E",
+     24,
+     25
+    ],
+    "k2": [
+     "N",
+     "E",
+     27,
+     24
+    ],
+    "k3": [
+     "A",
+     "G",
+     25,
+     24
+    ]
+   }
+  },
+  {
    "name": "5-1 Birthday Special",
    "date": "2026-10-24",
    "teams": {
