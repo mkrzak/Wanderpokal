@@ -5,13 +5,49 @@
    "name": "Christmas Tournament",
    "date": "2026-12-12",
    "letters": "ANGEL",
-   "_source": "Score sheet photo 12 Dec 2026. Rosters not recorded yet. Sheet's L 'For' total says 105; the games add to 113.",
+   "_source": "Score sheet photo 12 Dec 2026. Sheet's L 'For' total says 105; the games add to 113. Monika and Mitesh shared opposite for A.",
    "teams": {
-    "A": [],
-    "N": [],
-    "G": [],
-    "E": [],
-    "L": []
+    "A": [
+     "Dan T",
+     "Jordan",
+     "Nikki",
+     "Albert",
+     "Fede B",
+     "Monika",
+     "Mitesh"
+    ],
+    "N": [
+     "RJ",
+     "Arif",
+     "Mish",
+     "Max",
+     "Dario",
+     "Claudia"
+    ],
+    "G": [
+     "Juan",
+     "Gift",
+     "Veronica",
+     "Nicole",
+     "Jerry",
+     "Rory"
+    ],
+    "E": [
+     "Andrei",
+     "Patrick",
+     "Fernando",
+     "Michalis",
+     "Anna",
+     "Eren"
+    ],
+    "L": [
+     "Carrie",
+     "Roberto",
+     "Rachel",
+     "Dan AW",
+     "CJ",
+     "Ataturk"
+    ]
    },
    "games": {
     "g0": [

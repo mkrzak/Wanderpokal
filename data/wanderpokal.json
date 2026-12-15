@@ -7669,11 +7669,47 @@
    "date": "2026-12-12",
    "status": "final",
    "teams": {
-    "A": [],
-    "N": [],
-    "G": [],
-    "E": [],
-    "L": []
+    "A": [
+     "Dan T",
+     "Jordan",
+     "Nikki",
+     "Albert",
+     "Fede B",
+     "Monika",
+     "Mitesh"
+    ],
+    "N": [
+     "RJ",
+     "Arif",
+     "Mish",
+     "Max",
+     "Dario",
+     "Claudia"
+    ],
+    "G": [
+     "Juan",
+     "Gift",
+     "Veronica",
+     "Nicole",
+     "Jerry",
+     "Rory"
+    ],
+    "E": [
+     "Andrei",
+     "Patrick",
+     "Fernando",
+     "Michalis",
+     "Anna",
+     "Eren"
+    ],
+    "L": [
+     "Carrie",
+     "Roberto",
+     "Rachel",
+     "Dan W",
+     "CJ",
+     "Ataturk"
+    ]
    },
    "result": {
     "champion": "N",
