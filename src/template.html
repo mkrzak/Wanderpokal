@@ -901,6 +901,9 @@ function photoInfo(c){
   }
   const h = allNights().find(x => isSpecial(x) && x.date === c.date);
   if (h){ const st = h.matches && h.matches.length ? standings(h.matches) : null; const w = st ? st.order[0].team : null; return {title: nightLabel(h), sub: fmtDate(c.date, {weekday:'short', day:'numeric', month:'short', year:'numeric'}), winner: w, winners: w ? (h.teams[w] || []) : [], teams: h.teams, st}; }
+  const tr = allTours().find(x => x.date === c.date);          // 5-team tournaments: champions and every team
+  if (tr){ const R = tr.result || {}, w = R.champion || null, tm = tr.teams || {}, order = (R.places && R.places.length ? R.places : Object.keys(tm)).filter(Boolean);
+    return {title: nightLabel(tr), sub: fmtDate(c.date, {weekday:'short', day:'numeric', month:'short', year:'numeric'}), winner: null, winnerTeam: w, winners: w ? (tm[w] || []) : [], teams: tm, letters: order, places: R.places || null}; }
   const sl = (DATA.specialLegacy || []).find(x => x.date === c.date);
   return {title: sl ? sl.name : c.name, sub: fmtDate(c.date, {weekday:'short', day:'numeric', month:'short', year:'numeric'}), winner: null, winners: sl ? sl.players : [], teams: null};
 }
@@ -909,10 +912,11 @@ function photoCard(c, i){
   const who = ph.ltr && ph.ltr.length
     ? `<div class="phwin">${info.winner ? `<span class="chip ${info.winner}">Team ${info.winner}</span> ` : ''}<span class="muted">Left to right:</span> <b>${esc(ph.ltr.join(', '))}</b></div>`
     : info.winners.length
-    ? `<div class="phwin">${info.winner ? `<span class="chip ${info.winner}">Team ${info.winner}</span> ` : ''}<span class="muted">Winners:</span> <b>${esc(info.winners.join(', '))}</b></div>`
+    ? `<div class="phwin">${info.winner ? `<span class="chip ${info.winner}">Team ${info.winner}</span> ` : info.winnerTeam ? `<span class="chip ghost">Team ${esc(info.winnerTeam)}</span> ` : ''}<span class="muted">Winners:</span> <b>${esc(info.winners.join(', '))}</b></div>`
     : `<div class="phwin muted">${c.approx ? 'Winning team not confirmed.' : 'Line-up not in the spreadsheet.'}</div>`;
-  const all = info.teams && T.some(t => (info.teams[t] || []).length)
-    ? `<details><summary>Everyone who played</summary><div class="rosters">${T.map(t => `<div><h3 class="t${t}">Team ${t}${info.st ? ` · ${['', '1st', '2nd', '3rd'][info.st.byTeam[t].rank]}` : ''}</h3><p class="note" style="margin:2px 0 0;color:var(--fg)">${(info.teams[t] || []).map(esc).join(', ')}</p></div>`).join('')}</div></details>` : '';
+  const LT = info.letters || T, ord = n => ['', '1st', '2nd', '3rd', '4th', '5th', '6th'][n] || n + 'th';
+  const all = info.teams && LT.some(t => (info.teams[t] || []).length)
+    ? `<details><summary>Everyone who played</summary><div class="rosters">${LT.map(t => `<div><h3 class="t${t}">Team ${t}${info.st ? ` · ${['', '1st', '2nd', '3rd'][info.st.byTeam[t].rank]}` : info.places && info.places.includes(t) ? ` · ${ord(info.places.indexOf(t) + 1)}` : ''}</h3><p class="note" style="margin:2px 0 0;color:var(--fg)">${(info.teams[t] || []).map(esc).join(', ')}</p></div>`).join('')}</div></details>` : '';
   const img = !c.photos.length
     ? `<div class="phimg phnone" aria-hidden="true"><span>No photo</span></div>`
     : `<button type="button" class="phimg${ph.h > ph.w ? ' tall' : ''}" data-lb="${i}:0" aria-label="Open photos for ${esc(info.title)}"><img loading="lazy" src="${thumbSrc(ph.f)}"${focus(ph)} alt="${esc(info.title)} team photo">${c.photos.length > 1 ? `<span class="phcount">${c.photos.length} photos</span>` : ''}</button>`;
