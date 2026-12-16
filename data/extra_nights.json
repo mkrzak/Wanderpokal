@@ -612,6 +612,94 @@
      23
     ]
    ]
+  },
+  {
+   "id": "51-15122026",
+   "name": "5:1",
+   "series": "51",
+   "date": "2026-12-15",
+   "teams": {
+    "A": [
+     "Valentina",
+     "Ataturk",
+     "Sophie",
+     "Mish",
+     "Alex",
+     "Michalis"
+    ],
+    "B": [
+     "Nhenze",
+     "Lucinda",
+     "CJ",
+     "Arif",
+     "Karolina",
+     "Jose"
+    ],
+    "C": [
+     "Juan",
+     "Claudia",
+     "Patrick",
+     "Gregg",
+     "Dan T"
+    ]
+   },
+   "_note": "Team C also had a guest from another team (not listed).",
+   "matches": [
+    [
+     "A",
+     "B",
+     21,
+     18
+    ],
+    [
+     "B",
+     "C",
+     20,
+     11
+    ],
+    [
+     "A",
+     "C",
+     25,
+     20
+    ],
+    [
+     "A",
+     "B",
+     14,
+     15
+    ],
+    [
+     "B",
+     "C",
+     19,
+     21
+    ],
+    [
+     "A",
+     "C",
+     19,
+     20
+    ],
+    [
+     "A",
+     "B",
+     22,
+     20
+    ],
+    [
+     "B",
+     "C",
+     22,
+     21
+    ],
+    [
+     "A",
+     "C",
+     17,
+     23
+    ]
+   ]
   }
  ]
 }
